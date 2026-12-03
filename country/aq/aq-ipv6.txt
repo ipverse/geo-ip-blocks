@@ -300,7 +300,8 @@
 2a0f:1cc7:ff5c::/46
 2a0f:1cc7:ff6a::/47
 2a0f:1cc7:ff6c::/46
-2a0f:1cc7:ff74::/46
+2a0f:1cc7:ff75::/48
+2a0f:1cc7:ff76::/47
 2a0f:1cc7:ff78::/45
 2a0f:1cc7:ff80::/42
 2a0f:1cc7:ffc0::/43
